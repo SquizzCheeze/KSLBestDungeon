@@ -24,6 +24,9 @@ if (not Addon) then return; end
 -- ADD AN ENTRY AS PART OF RELEASING -- see CLAUDE.md's Releasing section.
 -- A version with no entry still shows the update note, just without bullets.
 local RELEASE_NOTES = {
+    ["1.8"] = {
+        "Ready for patch 12.1.7.",
+    },
     ["1.7"] = {
         "Create Group: picking a dungeon now selects its Mythic+ difficulty, instead of whatever the game chose from your item level.",
     },
