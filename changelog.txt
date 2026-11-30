@@ -1,6 +1,5 @@
 KSLBestDungeon Changelog
 ========================
 
-V1.8
+V1.9
 
-- Ready for patch 12.1.7.
